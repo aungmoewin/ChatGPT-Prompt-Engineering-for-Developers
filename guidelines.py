@@ -2,7 +2,7 @@ from huggingface_hub import InferenceClient
 
 client = InferenceClient(
     "deepseek-ai/DeepSeek-R1",
-    token="Your_Hugging_Face_API_Token",
+    token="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",
 )
 
 def get_completion(prompt, model="gpt-3.5-turbo"):
