@@ -1,0 +1,6 @@
+meta-llama/Llama-3.1-8B-Instruct
+deepseek-ai/DeepSeek-R1
+Qwen/Qwen2.5-7B-Instruct
+
+Gemma 2 (Google)
+Mistral Nemo
